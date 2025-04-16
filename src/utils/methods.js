@@ -28,3 +28,16 @@ export const fetcher = async (urls) => {
     console.error(error);
   }
 };
+
+export const cn = (...args) => {
+  return args
+    .flatMap((arg) => {
+      if (typeof arg === "string") {
+        return arg.split(" ");
+      } else if (typeof arg === "object" && arg !== null) {
+        return Object.keys(arg).filter((key) => arg[key]);
+      }
+      return [];
+    })
+    .join(" ");
+};

@@ -19,9 +19,9 @@ export const IncrementComponent = () => {
   const dispatch = useDispatch();
   const handlePlus = () => dispatch(increment());
   const handleMinus = () => dispatch(decrement());
-
+ 
   return (
-    <Row className="columns-1">
+    <Row className="columns-1 ">
       <Col className="text-center text-danger" xs={12}>
         Redux counter example
       </Col>
@@ -38,6 +38,7 @@ export const IncrementComponent = () => {
         </Col>
       </Row>
       <CounterResult />
+      <div className="border-bottom"></div>
     </Row>
   );
 };

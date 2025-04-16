@@ -4,7 +4,7 @@ import { Card, Container } from "react-bootstrap";
 
 export const MainLayout = ({ children }) => {
   return (
-    <Container>
+    <Container  className="d-flex justify-content-center">
       <Card style={{ width: "50vw" }}>
         <Card.Body>
           <Card.Title>KIOSK</Card.Title>
