@@ -80,7 +80,7 @@ Projekt využíva technológie:
 ## Created by
 
 **Michal Krasňanský**  
-Email: miso.krasnanskz@gmail.com  
+Email: miso.krasnansky@gmail.com  
 GitHub: [mkrasnansk](https://github.com/mkrasnansk)  
 © 2025
 `;
